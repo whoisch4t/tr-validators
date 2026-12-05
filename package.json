@@ -1,0 +1,25 @@
+{
+  "name": "tr-validators",
+  "version": "0.1.0",
+  "description": "Lightweight validators for Turkish IDs, tax numbers, IBANs and phone numbers",
+  "author": "whoisch4t",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "turkey",
+    "tckn",
+    "vkn",
+    "iban",
+    "validation",
+    "zod"
+  ],
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
