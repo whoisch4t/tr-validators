@@ -1,4 +1,4 @@
-export function isValidVKN(vkn: string): boolean {
+export function isVkn(vkn: string): boolean {
   if (typeof vkn !== 'string') return false;
 
   const clean = vkn.trim();

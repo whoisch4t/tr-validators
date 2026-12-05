@@ -1,4 +1,4 @@
-export function isValidTCKN(tckn: string): boolean {
+export function isTckn(tckn: string): boolean {
   if (typeof tckn !== 'string') return false;
 
   const clean = tckn.trim();
